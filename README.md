@@ -1,3 +1,13 @@
+# Replaced by [`paketo-buildpacks/jvm-vendors`](https://github.com/paketo-buildpacks/jvm-vendors)
+
+The Paketo Buildpack for GraalVM is now built and released from the [`jvm-vendors`](https://github.com/paketo-buildpacks/jvm-vendors) repository, together with the nine other JVM vendor buildpacks.
+
+* The buildpack ID (`paketo-buildpacks/graalvm`) and the image (`docker.io/paketobuildpacks/graalvm`) stay the same.
+* Versions 10 and later are released from `jvm-vendors`. This repository holds the source of the earlier versions.
+* Please open new issues and pull requests in `jvm-vendors`. This repository will be archived.
+
+Read [One buildpack, ten JVM vendors](https://blog.paketo.io/posts/one-buildpack-ten-jvm-vendors/) for the details.
+
 # Paketo Buildpack for GraalVM
 
 ## Buildpack ID: `paketo-buildpacks/graalvm`
